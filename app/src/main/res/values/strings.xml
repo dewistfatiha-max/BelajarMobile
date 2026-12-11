@@ -1,0 +1,23 @@
+
+<resources>
+    <string name="app_name">Kartu Profil</string>
+    <string name="judul_profil">Profil Saya</string>
+    <string name="subjudul_profil">Mahasiswa Informatika</string>
+    <string name="deskripsi_profil">Suka belajar pemrograman mobile dan menjelajahi hal baru.</string>
+    <string name="hint_nama">Nama lengkap</string>
+    <string name="hint_email">Alamat email</string>
+    <string name="tombol_simpan">Simpan</string>
+    <string name="tombol_batal">Batal</string>
+    <string name="desc_foto">Foto profil</string>
+
+    <!-- TAMBAHAN Pertemuan 6 -->
+    <string name="judul_tentang">Tentang Saya</string>
+    <string name="tombol_kembali">Kembali</string>
+
+    <!-- TAMBAHAN USER ADAPTER -->
+    <string name="username_format">\@%1$s</string>
+
+    <!-- Pertemuan 11: Eksplorasi Simulasi Coroutine -->
+    <string name="simulasi_delay">Simulasi Proses Lama (Delay 3s)</string>
+
+</resources>
